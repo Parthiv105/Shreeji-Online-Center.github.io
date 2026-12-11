@@ -24,7 +24,7 @@
         "--color-paper": "#f6f4ee",
         "--color-white": "#fffefa",
         "--color-ink": "#1d2924",
-        "--color-muted": "#68716b",
+        "--color-muted": "#59625c",
         "--color-line": "#dedfd6",
         "--color-forest": "#17382e",
         "--color-forest-dark": "#102a22",
@@ -65,13 +65,48 @@
       "timezone": "Asia/Kolkata",
       "timezoneLabel": "India Standard Time",
       "hours": [
-        { "day": 0, "name": "Sunday", "opens": null, "closes": null },
-        { "day": 1, "name": "Monday", "opens": "08:00", "closes": "20:00" },
-        { "day": 2, "name": "Tuesday", "opens": "08:00", "closes": "20:00" },
-        { "day": 3, "name": "Wednesday", "opens": "08:00", "closes": "20:00" },
-        { "day": 4, "name": "Thursday", "opens": "08:00", "closes": "20:00" },
-        { "day": 5, "name": "Friday", "opens": "08:00", "closes": "20:00" },
-        { "day": 6, "name": "Saturday", "opens": "08:00", "closes": "20:00" }
+        {
+          "day": 0,
+          "name": "Sunday",
+          "opens": null,
+          "closes": null
+        },
+        {
+          "day": 1,
+          "name": "Monday",
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "opens": "08:00",
+          "closes": "20:00"
+        }
       ],
       "maps": {
         "directions": "https://www.google.com/maps/dir/?api=1&destination=Shreeji+Xerox+%26+Online+Center%2C+Spandan+Complex%2C+Ramkrishna+Nagar%2C+Rajkot%2C+Gujarat+360002",
@@ -79,17 +114,53 @@
       }
     },
     "navigation": [
-      { "label": "Home", "href": "index.html", "page": "home" },
-      { "label": "All services", "href": "services.html", "page": "services" },
-      { "label": "Online services", "href": "online-services.html", "page": "online" },
-      { "label": "Print & documents", "href": "print-services.html", "page": "print" },
-      { "label": "Visit us", "href": "contact.html", "page": "contact" }
+      {
+        "label": "Home",
+        "href": "index.html",
+        "page": "home"
+      },
+      {
+        "label": "All services",
+        "href": "services.html",
+        "page": "services"
+      },
+      {
+        "label": "Online services",
+        "href": "online-services.html",
+        "page": "online"
+      },
+      {
+        "label": "Print & documents",
+        "href": "print-services.html",
+        "page": "print"
+      },
+      {
+        "label": "Visit us",
+        "href": "contact.html",
+        "page": "contact"
+      }
     ],
     "quickLinks": [
-      { "label": "Online services", "href": "online-services.html", "page": "online" },
-      { "label": "Print & documents", "href": "print-services.html", "page": "print" },
-      { "label": "Visit & opening hours", "href": "contact.html", "page": "contact" },
-      { "label": "Privacy", "href": "privacy.html", "page": "privacy" }
+      {
+        "label": "Online services",
+        "href": "online-services.html",
+        "page": "online"
+      },
+      {
+        "label": "Print & documents",
+        "href": "print-services.html",
+        "page": "print"
+      },
+      {
+        "label": "Visit & opening hours",
+        "href": "contact.html",
+        "page": "contact"
+      },
+      {
+        "label": "Privacy",
+        "href": "privacy.html",
+        "page": "privacy"
+      }
     ],
     "services": [
       {
@@ -169,8 +240,16 @@
           "title": "One friendly stop for",
           "emphasis": "print, forms & more.",
           "intro": "From everyday photocopies to help with online applications, get practical document services close to home in Ramkrishna Nagar.",
-          "primary": { "label": "Explore all services", "href": "services.html", "style": "accent" },
-          "secondary": { "label": "Plan your visit", "href": "contact.html", "style": "outline" },
+          "primary": {
+            "label": "Explore all services",
+            "href": "services.html",
+            "style": "accent"
+          },
+          "secondary": {
+            "label": "Plan your visit",
+            "href": "contact.html",
+            "style": "outline"
+          },
           "note": "Need something specific? Call to check availability.",
           "artLabel": "Illustration of a printer and document services",
           "artSticker": "YOUR LOCAL<br>DOCUMENT DESK",
@@ -178,24 +257,69 @@
           "artFooter": "Print · Apply · Collect"
         },
         "trust": [
-          { "value": "6 days", "label": "Open Monday to Saturday" },
-          { "value": "8 AM–8 PM", "label": "Regular business hours" },
-          { "value": "Shop G-4", "label": "Ground floor, easy to find" },
-          { "value": "Local help", "label": "Ask us before you visit" }
+          {
+            "value": "6 days",
+            "label": "Open Monday to Saturday"
+          },
+          {
+            "value": "8 AM–8 PM",
+            "label": "Regular business hours"
+          },
+          {
+            "value": "Shop G-4",
+            "label": "Ground floor, easy to find"
+          },
+          {
+            "value": "Local help",
+            "label": "Ask us before you visit"
+          }
         ],
         "categories": [
-          { "icon": "▤", "label": "01 / PRINT", "title": "Print & photocopy", "description": "Black-and-white or color copies, WhatsApp printouts and passport-size photos.", "linkLabel": "Explore print services", "href": "print-services.html", "style": "print" },
-          { "icon": "⌘", "label": "02 / ONLINE", "title": "Online assistance", "description": "Help with forms for education, exams and jobs, plus ID and e-service assistance.", "linkLabel": "Explore online services", "href": "online-services.html", "style": "online" },
-          { "icon": "▧", "label": "03 / FINISHING", "title": "Finish & prepare", "description": "Spiral binding, lamination, document scanning and clean typing support.", "linkLabel": "Explore document services", "href": "print-services.html#finishing", "style": "finish" }
+          {
+            "icon": "▤",
+            "label": "01 / PRINT",
+            "title": "Print & photocopy",
+            "description": "Black-and-white or color copies, WhatsApp printouts and passport-size photos.",
+            "linkLabel": "Explore print services",
+            "href": "print-services.html",
+            "style": "print"
+          },
+          {
+            "icon": "⌘",
+            "label": "02 / ONLINE",
+            "title": "Online assistance",
+            "description": "Help with forms for education, exams and jobs, plus ID and e-service assistance.",
+            "linkLabel": "Explore online services",
+            "href": "online-services.html",
+            "style": "online"
+          },
+          {
+            "icon": "▧",
+            "label": "03 / FINISHING",
+            "title": "Finish & prepare",
+            "description": "Spiral binding, lamination, document scanning and clean typing support.",
+            "linkLabel": "Explore document services",
+            "href": "print-services.html#finishing",
+            "style": "finish"
+          }
         ],
         "process": {
           "eyebrow": "A simple way to get started",
           "title": "Tell us what you need.",
           "emphasis": "We’ll guide the next step.",
           "steps": [
-            { "title": "Choose a service", "description": "Browse the service pages or call us with your question." },
-            { "title": "Check details first", "description": "We’ll confirm what’s available and what information to bring." },
-            { "title": "Visit the counter", "description": "Find us at Shop G-4, Spandan Complex, Ramkrishna Nagar." }
+            {
+              "title": "Choose a service",
+              "description": "Browse the service pages or call us with your question."
+            },
+            {
+              "title": "Check details first",
+              "description": "We’ll confirm what’s available and what information to bring."
+            },
+            {
+              "title": "Visit the counter",
+              "description": "Find us at Shop G-4, Spandan Complex, Ramkrishna Nagar."
+            }
           ]
         },
         "visit": {
@@ -220,15 +344,35 @@
           "intro": "Browse the services available at Shreeji Xerox & Online Center. For current availability, requirements or pricing, please call before visiting."
         },
         "filters": [
-          { "label": "All services", "value": "all" },
-          { "label": "Print", "value": "Print" },
-          { "label": "Online assistance", "value": "Online" },
-          { "label": "Finishing", "value": "Finishing" }
+          {
+            "label": "All services",
+            "value": "all"
+          },
+          {
+            "label": "Print",
+            "value": "Print"
+          },
+          {
+            "label": "Online assistance",
+            "value": "Online"
+          },
+          {
+            "label": "Finishing",
+            "value": "Finishing"
+          }
         ],
-        "search": { "label": "Search services", "placeholder": "Try “forms”, “photo” or “binding”", "button": "Search" },
+        "search": {
+          "label": "Search services",
+          "placeholder": "Try “forms”, “photo” or “binding”",
+          "button": "Search"
+        },
         "empty": "No services match that search. Try another word or view all services.",
         "note": "Services, requirements and availability can vary. Call to check before you visit.",
-        "cta": { "eyebrow": "Need help choosing?", "title": "Ask us before you make the trip.", "button": "Call" }
+        "cta": {
+          "eyebrow": "Need help choosing?",
+          "title": "Ask us before you make the trip.",
+          "button": "Call"
+        }
       },
       "online": {
         "path": "online-services.html",
@@ -242,35 +386,80 @@
           "emphasis": "with a little help.",
           "intro": "Need a hand with a form or document? Ask about the assistance available at our Ramkrishna Nagar counter. We’ll confirm the current process before you share your information.",
           "buttons": [
-            { "label": "Call to check availability", "href": "tel", "style": "accent" },
-            { "label": "Visit the center", "href": "contact.html", "style": "outline" }
+            {
+              "label": "Call to check availability",
+              "href": "tel",
+              "style": "accent"
+            },
+            {
+              "label": "Visit the center",
+              "href": "contact.html",
+              "style": "outline"
+            }
           ]
         },
         "details": [
           {
-            "id": "forms", "eyebrow": "Applications & forms", "title": "Form-filling assistance",
-            "paragraphs": ["Ask about support for college admissions, scholarships, government exams and job applications. Requirements differ by application, so check the official notice and confirm which details or documents to bring before starting."],
-            "bullets": ["Keep the relevant application link or notice handy.", "Bring the information and documents requested by that application.", "Review every detail on screen before any application is submitted."],
-            "link": { "label": "Ask about form assistance", "href": "tel" }
+            "id": "forms",
+            "eyebrow": "Applications & forms",
+            "title": "Form-filling assistance",
+            "paragraphs": [
+              "Ask about support for college admissions, scholarships, government exams and job applications. Requirements differ by application, so check the official notice and confirm which details or documents to bring before starting."
+            ],
+            "bullets": [
+              "Keep the relevant application link or notice handy.",
+              "Bring the information and documents requested by that application.",
+              "Review every detail on screen before any application is submitted."
+            ],
+            "link": {
+              "label": "Ask about form assistance",
+              "href": "tel"
+            }
           },
           {
-            "id": "id-services", "eyebrow": "ID & e-services", "title": "Help with ID-related services",
-            "paragraphs": ["The center lists Aadhaar and PAN printouts, PVC card printing and portal assistance. The exact service available depends on the request and current official portal process. We are an assistance center, not a government office or issuing authority."],
-            "bullets": ["Call first to check whether the specific service is currently available.", "Use official government portals for current rules and application status.", "Never share an OTP, password or PIN with anyone."],
-            "link": { "label": "Check ID-service availability", "href": "tel" }
+            "id": "id-services",
+            "eyebrow": "ID & e-services",
+            "title": "Help with ID-related services",
+            "paragraphs": [
+              "The center lists Aadhaar and PAN printouts, PVC card printing and portal assistance. The exact service available depends on the request and current official portal process. We are an assistance center, not a government office or issuing authority."
+            ],
+            "bullets": [
+              "Call first to check whether the specific service is currently available.",
+              "Use official government portals for current rules and application status.",
+              "Never share an OTP, password or PIN with anyone."
+            ],
+            "link": {
+              "label": "Check ID-service availability",
+              "href": "tel"
+            }
           },
           {
-            "id": "typing", "eyebrow": "Writing & preparation", "title": "Resume, typing & document formatting",
-            "paragraphs": ["Get help with resume formatting, cover letters and typing of official or personal documents. Bring your content and any format instructions you need followed."],
-            "link": { "label": "See document services", "href": "print-services.html#scanning" }
+            "id": "typing",
+            "eyebrow": "Writing & preparation",
+            "title": "Resume, typing & document formatting",
+            "paragraphs": [
+              "Get help with resume formatting, cover letters and typing of official or personal documents. Bring your content and any format instructions you need followed."
+            ],
+            "link": {
+              "label": "See document services",
+              "href": "print-services.html#scanning"
+            }
           }
         ],
         "callout": {
-          "eyebrow": "Your information matters", "title": "Keep your accounts secure.",
+          "eyebrow": "Your information matters",
+          "title": "Keep your accounts secure.",
           "description": "Do not share passwords, PINs or one-time passcodes. Review application details yourself before submission, and ask how any document will be used before providing it.",
-          "link": { "label": "Read our website privacy note", "href": "privacy.html" }
+          "link": {
+            "label": "Read our website privacy note",
+            "href": "privacy.html"
+          }
         },
-        "cta": { "eyebrow": "Not sure what to bring?", "title": "Call before you visit.", "description": "We can check what information is relevant for the service you need." }
+        "cta": {
+          "eyebrow": "Not sure what to bring?",
+          "title": "Call before you visit.",
+          "description": "We can check what information is relevant for the service you need."
+        }
       },
       "print": {
         "path": "print-services.html",
@@ -284,40 +473,83 @@
           "emphasis": "to a finished file.",
           "intro": "Print, photocopy and document finishing services at one neighborhood counter. Call ahead to confirm formats, turnaround and current pricing.",
           "buttons": [
-            { "label": "Check print availability", "href": "tel", "style": "accent" },
-            { "label": "Browse all services", "href": "services.html", "style": "outline" }
+            {
+              "label": "Check print availability",
+              "href": "tel",
+              "style": "accent"
+            },
+            {
+              "label": "Browse all services",
+              "href": "services.html",
+              "style": "outline"
+            }
           ]
         },
         "details": [
           {
-            "id": "photocopy", "eyebrow": "Copies & printouts", "title": "Black-and-white & color photocopy",
-            "paragraphs": ["Photocopy notes, forms and everyday office documents. A4, Legal and A3 options were listed by the center; confirm availability and pricing when you call.", "For a smoother visit, bring the original or a clear digital file and let us know the paper size and number of copies you need."]
+            "id": "photocopy",
+            "eyebrow": "Copies & printouts",
+            "title": "Black-and-white & color photocopy",
+            "paragraphs": [
+              "Photocopy notes, forms and everyday office documents. A4, Legal and A3 options were listed by the center; confirm availability and pricing when you call.",
+              "For a smoother visit, bring the original or a clear digital file and let us know the paper size and number of copies you need."
+            ]
           },
           {
-            "id": "whatsapp-print", "eyebrow": "Send a file", "title": "WhatsApp printouts",
-            "paragraphs": ["Ask about printing PDFs, Word documents or photos shared through WhatsApp. If you send a file before travelling, call to confirm it has been received and when it will be ready."],
+            "id": "whatsapp-print",
+            "eyebrow": "Send a file",
+            "title": "WhatsApp printouts",
+            "paragraphs": [
+              "Ask about printing PDFs, Word documents or photos shared through WhatsApp. If you send a file before travelling, call to confirm it has been received and when it will be ready."
+            ],
             "buttons": [
-              { "label": "Ask on WhatsApp", "href": "whatsapp", "style": "accent", "message": "Hello Shreeji Xerox & Online Center, I have a question about a print job." },
-              { "label": "Call the shop", "href": "tel", "style": "outline" }
+              {
+                "label": "Ask on WhatsApp",
+                "href": "whatsapp",
+                "style": "accent",
+                "message": "Hello Shreeji Xerox & Online Center, I have a question about a print job."
+              },
+              {
+                "label": "Call the shop",
+                "href": "tel",
+                "style": "outline"
+              }
             ],
             "finePrint": "Please do not send passwords, PINs or one-time passcodes. Confirm the price and pickup time directly with the shop."
           },
           {
-            "id": "photos", "eyebrow": "Photo prints", "title": "Passport & stamp-size photos",
-            "paragraphs": ["Ask about passport-size and stamp-size photo prints. Check the required photo size and background for your specific application before ordering."]
+            "id": "photos",
+            "eyebrow": "Photo prints",
+            "title": "Passport & stamp-size photos",
+            "paragraphs": [
+              "Ask about passport-size and stamp-size photo prints. Check the required photo size and background for your specific application before ordering."
+            ]
           },
           {
-            "id": "finishing", "eyebrow": "Finishing", "title": "Binding, lamination & scanning",
-            "paragraphs": ["Prepare projects and documents with spiral binding, laminate selected documents, or ask about scanning to WhatsApp or email. Contact the shop first for size, file-format and availability details."],
-            "tags": ["Spiral binding", "Lamination", "Scanning"]
+            "id": "finishing",
+            "eyebrow": "Finishing",
+            "title": "Binding, lamination & scanning",
+            "paragraphs": [
+              "Prepare projects and documents with spiral binding, laminate selected documents, or ask about scanning to WhatsApp or email. Contact the shop first for size, file-format and availability details."
+            ],
+            "tags": [
+              "Spiral binding",
+              "Lamination",
+              "Scanning"
+            ]
           },
           {
-            "id": "scanning", "eyebrow": "Typing support", "title": "Document typing & formatting",
-            "paragraphs": ["For resumes, cover letters or typed documents, bring your text, spelling and any formatting instructions. See the online services page for more information."]
+            "id": "scanning",
+            "eyebrow": "Typing support",
+            "title": "Document typing & formatting",
+            "paragraphs": [
+              "For resumes, cover letters or typed documents, bring your text, spelling and any formatting instructions. See the online services page for more information."
+            ]
           }
         ],
         "cta": {
-          "eyebrow": "Before you send a file", "title": "Confirm the details with us.",
+          "eyebrow": "Before you send a file",
+          "title": "Confirm the details with us.",
           "description": "File received, print options, price and pickup time are best confirmed directly."
         }
       },
@@ -333,14 +565,27 @@
           "emphasis": "to find.",
           "intro": "Visit Shreeji Xerox & Online Center at Spandan Complex, Rajkot. Call ahead if you want to check a service or ask what to bring.",
           "buttons": [
-            { "label": "Call", "href": "tel", "style": "accent" },
-            { "label": "Get directions", "href": "directions", "style": "outline", "external": true }
+            {
+              "label": "Call",
+              "href": "tel",
+              "style": "accent"
+            },
+            {
+              "label": "Get directions",
+              "href": "directions",
+              "style": "outline",
+              "external": true
+            }
           ]
         },
         "planning": {
-          "eyebrow": "Planning your visit", "title": "Check first if your task is time-sensitive.",
+          "eyebrow": "Planning your visit",
+          "title": "Check first if your task is time-sensitive.",
           "description": "Online forms and document requirements can change. Call us before travelling so you can confirm current availability and what to bring.",
-          "link": { "label": "Review the service list", "href": "services.html" }
+          "link": {
+            "label": "Review the service list",
+            "href": "services.html"
+          }
         }
       },
       "privacy": {
@@ -358,15 +603,23 @@
         "sections": [
           {
             "title": "This website",
-            "paragraphs": ["This is an informational static website. It does not include an account, contact form, payment form or website-based document upload. The site code does not intentionally collect personal information through a backend."]
+            "paragraphs": [
+              "This is an informational static website. It does not include an account, contact form, payment form or website-based document upload. The site code does not intentionally collect personal information through a backend."
+            ]
           },
           {
             "title": "External services",
-            "paragraphs": ["Links to WhatsApp, Instagram and Google Maps open services operated by other organizations. The contact page also embeds a Google Map that may connect to Google when it loads. Those providers’ own privacy policies and terms apply. WhatsApp messages and files you choose to send are handled by WhatsApp and the recipient’s devices and accounts.", "Only share documents or personal information when needed for a service. Do not send passwords, PINs or one-time passcodes. Review application details before submission."]
+            "paragraphs": [
+              "Links to WhatsApp, Instagram and Google Maps open services operated by other organizations. The contact page also embeds a Google Map that may connect to Google when it loads. Those providers’ own privacy policies and terms apply. WhatsApp messages and files you choose to send are handled by WhatsApp and the recipient’s devices and accounts.",
+              "Only share documents or personal information when needed for a service. Do not send passwords, PINs or one-time passcodes. Review application details before submission."
+            ]
           },
           {
             "title": "Questions about document handling",
-            "paragraphs": ["Information about how a document is handled at the center is not collected by this website. Please ask the center directly before providing documents or personal details.", "Call {{phone}} or visit {{address}}."]
+            "paragraphs": [
+              "Information about how a document is handled at the center is not collected by this website. Please ask the center directly before providing documents or personal details.",
+              "Call {{phone}} or visit {{address}}."
+            ]
           }
         ],
         "notice": "This website privacy note covers the website only. It is not a complete privacy policy for third-party services or in-person services."

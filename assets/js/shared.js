@@ -24,7 +24,8 @@ function safeHref(value, site) {
 
 function linkAttributes(link, site) {
     var attributes = ' href="' + escapeHtml(safeHref(link.href, site)) + '"';
-    if (link.external) attributes += ' target="_blank" rel="noopener noreferrer"';
+    if (link.external)
+        attributes += ' target="_blank" rel="noopener noreferrer"';
     return attributes;
 }
 
@@ -63,9 +64,7 @@ function renderButton(link, site) {
         '" href="' +
         escapeHtml(href) +
         '"' +
-        (link.external ||
-        link.href === "whatsapp" ||
-        link.href === "directions"
+        (link.external || link.href === "whatsapp" || link.href === "directions"
             ? ' target="_blank" rel="noopener noreferrer"'
             : "") +
         ">" +
@@ -148,7 +147,9 @@ function renderFooter(site, pageKey) {
                 '"' +
                 (item.page === pageKey ? ' aria-current="page"' : "") +
                 ">" +
-                escapeHtml(item.page === "contact" ? "Contact & hours" : "Services") +
+                escapeHtml(
+                    item.page === "contact" ? "Contact & hours" : "Services",
+                ) +
                 "</a>"
             );
         });
@@ -322,7 +323,9 @@ export function renderDetails(details, site) {
                   "</ul>"
                 : "";
             var buttons = item.buttons ? renderButtons(item.buttons, site) : "";
-            var link = item.link ? renderLink(item.link, site, "text-link") : "";
+            var link = item.link
+                ? renderLink(item.link, site, "text-link")
+                : "";
             var finePrint = item.finePrint
                 ? '<p class="fine-print">' + escapeHtml(item.finePrint) + "</p>"
                 : "";
@@ -346,7 +349,9 @@ export function renderDetails(details, site) {
             );
         })
         .join("");
-    return '<section class="section shell detail-list">' + blocks + "</section>";
+    return (
+        '<section class="section shell detail-list">' + blocks + "</section>"
+    );
 }
 
 export function renderCta(cta, site) {
@@ -416,7 +421,8 @@ function applyTheme(site) {
             '">' +
             escapeHtml(site.brand.mark) +
             "</text></svg>";
-        icon.href = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+        icon.href =
+            "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
     }
 }
 
@@ -424,7 +430,9 @@ function applyMeta(page, site) {
     document.title = page.meta.title;
     var description = document.querySelector('meta[name="description"]');
     var ogTitle = document.querySelector('meta[property="og:title"]');
-    var ogDescription = document.querySelector('meta[property="og:description"]');
+    var ogDescription = document.querySelector(
+        'meta[property="og:description"]',
+    );
     var ogUrl = document.querySelector('meta[property="og:url"]');
     var locale = document.querySelector('meta[property="og:locale"]');
     var canonical = document.querySelector('link[rel="canonical"]');
@@ -534,12 +542,15 @@ function updateHours(site) {
     var opening =
         Number(today.opens.slice(0, 2)) * 60 + Number(today.opens.slice(3, 5));
     var closing =
-        Number(today.closes.slice(0, 2)) * 60 + Number(today.closes.slice(3, 5));
+        Number(today.closes.slice(0, 2)) * 60 +
+        Number(today.closes.slice(3, 5));
     if (minuteOfDay >= opening && minuteOfDay < closing) {
-        message.textContent = "Open now · closes at " + formatTime(today.closes);
+        message.textContent =
+            "Open now · closes at " + formatTime(today.closes);
         setOpenStatus(true);
     } else if (minuteOfDay < opening) {
-        message.textContent = "Closed · opens today at " + formatTime(today.opens);
+        message.textContent =
+            "Closed · opens today at " + formatTime(today.opens);
         setOpenStatus(false);
     } else {
         message.textContent =
@@ -553,7 +564,9 @@ function initializeDirectory() {
     var cards = Array.prototype.slice.call(
         document.querySelectorAll("[data-service-grid] [data-category]"),
     );
-    var filters = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
+    var filters = Array.prototype.slice.call(
+        document.querySelectorAll("[data-filter]"),
+    );
     if (!input || !cards.length) return;
     var count = document.querySelector("[data-result-count]");
     var empty = document.querySelector("[data-empty-state]");
@@ -563,8 +576,13 @@ function initializeDirectory() {
         var visible = 0;
         cards.forEach(function (card) {
             var matchesFilter =
-                activeFilter === "all" || card.dataset.category === activeFilter;
-            var text = (card.textContent + " " + (card.dataset.search || "")).toLocaleLowerCase();
+                activeFilter === "all" ||
+                card.dataset.category === activeFilter;
+            var text = (
+                card.textContent +
+                " " +
+                (card.dataset.search || "")
+            ).toLocaleLowerCase();
             var show = matchesFilter && (!query || text.includes(query));
             card.hidden = !show;
             if (show) visible += 1;
@@ -630,14 +648,10 @@ export function startPage(renderPage) {
             if (!page) throw new Error("Missing page data for: " + pageKey);
             applyTheme(site);
             applyMeta(page, site);
-            document.querySelector("[data-site-header]").innerHTML = renderHeader(
-                site,
-                pageKey,
-            );
-            document.querySelector("[data-site-footer]").innerHTML = renderFooter(
-                site,
-                pageKey,
-            );
+            document.querySelector("[data-site-header]").innerHTML =
+                renderHeader(site, pageKey);
+            document.querySelector("[data-site-footer]").innerHTML =
+                renderFooter(site, pageKey);
             document.querySelector("[data-mobile-dock]").innerHTML = renderDock(
                 site,
                 pageKey,

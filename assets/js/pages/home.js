@@ -1,6 +1,12 @@
 "use strict";
 
-import { escapeHtml, phoneLink, renderButtons, renderHero, startPage } from "../shared.js";
+import {
+    escapeHtml,
+    phoneLink,
+    renderButtons,
+    renderHero,
+    startPage,
+} from "../shared.js";
 
 function renderHome(page, site) {
     var trust = page.trust
@@ -48,7 +54,10 @@ function renderHome(page, site) {
             );
         })
         .join("");
-    var visitTitle = escapeHtml(page.visit.title).replaceAll("&lt;br&gt;", "<br>");
+    var visitTitle = escapeHtml(page.visit.title).replaceAll(
+        "&lt;br&gt;",
+        "<br>",
+    );
     return (
         renderHero(page.hero, site, true) +
         '<section class="trust-strip" aria-label="At a glance"><div class="shell trust-grid">' +

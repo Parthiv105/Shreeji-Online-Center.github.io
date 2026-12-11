@@ -1,0 +1,92 @@
+@layer reset, base, components, utilities;
+
+@layer components {
+    .detail-block h2 {
+        font-family: var(--font-display);
+        font-weight: 500;
+        letter-spacing: -0.045em;
+    }
+
+    .detail-list {
+        padding-top: 1rem;
+    }
+
+    .detail-block {
+        display: grid;
+        grid-template-columns: 4rem minmax(0, 1fr);
+        gap: 1.4rem;
+        max-width: 58rem;
+        margin-inline: auto;
+        padding-block: clamp(2rem, 5vw, 3.7rem);
+        border-top: 1px solid var(--color-line);
+        scroll-margin-top: 2rem;
+    }
+
+    .detail-index {
+        color: var(--color-accent-dark);
+        font-size: 0.9rem;
+        font-weight: 800;
+    }
+
+    .detail-block .eyebrow {
+        margin-bottom: 0.5rem;
+    }
+
+    .detail-block h2 {
+        font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+        line-height: 1.12;
+    }
+
+    .detail-block p:not(.eyebrow) {
+        max-width: 47rem;
+        margin-top: 0.85rem;
+        color: var(--color-muted);
+    }
+
+    .detail-block .text-link {
+        margin-top: 1rem;
+    }
+
+    .detail-block .button-row {
+        margin-top: 1.2rem;
+    }
+
+    .check-list {
+        display: grid;
+        gap: 0.6rem;
+        margin: 1rem 0 0;
+        padding-inline-start: 1.2rem;
+        color: var(--color-muted);
+    }
+
+    .check-list li::marker {
+        color: var(--color-accent-dark);
+    }
+
+    .inline-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+        margin: 1rem 0 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .inline-tags li {
+        padding: 0.45rem 0.8rem;
+        border: 1px solid var(--color-line);
+        border-radius: 999px;
+        background: var(--color-white);
+        font-size: 0.8rem;
+        font-weight: 650;
+    }
+}
+
+@layer utilities {
+    @media (max-width: 42rem) {
+        .detail-block {
+            grid-template-columns: 2rem minmax(0, 1fr);
+            gap: 0.6rem;
+        }
+    }
+}

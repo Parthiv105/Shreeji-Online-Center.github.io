@@ -41,7 +41,7 @@ function renderServiceDirectory(page, site) {
     return (
         renderHero(page.hero, site, false) +
         '<section class="section shell directory-section"><search class="service-search"><form action="services.html" method="get" data-service-search>' +
-        "<label for=\"service-query\">" +
+        '<label for="service-query">' +
         escapeHtml(page.search.label) +
         '</label><div class="search-control"><span aria-hidden="true">⌕</span>' +
         '<input id="service-query" name="q" type="search" placeholder="' +

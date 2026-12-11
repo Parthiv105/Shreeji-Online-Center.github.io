@@ -63,7 +63,9 @@ function renderContact(page, site) {
         '" src="' +
         escapeHtml(site.contact.maps.embed) +
         '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><p>' +
-        escapeHtml([address.building, address.street, address.city].join(" · ")) +
+        escapeHtml(
+            [address.building, address.street, address.city].join(" · "),
+        ) +
         "</p></div></section>" +
         '<section class="section section-tint"><div class="shell privacy-callout"><span class="callout-icon" aria-hidden="true">i</span><div><p class="eyebrow">' +
         escapeHtml(page.planning.eyebrow) +
