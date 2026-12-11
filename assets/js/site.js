@@ -515,6 +515,12 @@
       if (!response.ok) throw new Error("Could not load site.json (HTTP " + response.status + ").");
       return response.json();
     })
-    .then(render)
+    .then(function (data) {
+      var site = data && data.site;
+      if (!site || !site.pages) {
+        throw new Error("Site configuration must contain a site object with page data.");
+      }
+      render(site);
+    })
     .catch(showError);
 }());
