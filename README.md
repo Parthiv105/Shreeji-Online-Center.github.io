@@ -25,6 +25,8 @@ Edit `assets/data/site.json` to update the website. It is plain JSON, so keep pr
 
 The page files (`index.html`, `services.html`, `online-services.html`, `print-services.html`, `contact.html`, and `privacy.html`) select which `site.pages` entry to display. If you add another page, create a matching HTML shell with its `data-page` key.
 
+Each HTML page loads its own JavaScript entry from `assets/js/pages/`. Shared navigation, metadata, theme, links and other reusable behavior live in `assets/js/shared.js`; the online and print service pages also reuse `assets/js/details.js`. Keep page-only rendering in its matching entry so other pages do not download it.
+
 The existing [`LICENSE`](LICENSE) is the MIT License for the site's software. Confirm that this is the intended license before redistributing the code; it does not grant rights to third-party services or marks.
 
 ## Preview
