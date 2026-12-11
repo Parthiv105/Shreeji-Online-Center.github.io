@@ -1,5 +1,6 @@
 {
   "site": {
+    "url": "https://parthiv105.github.io/Shreeji-Online-Center.github.io/",
     "language": "en-IN",
     "locale": "en_IN",
     "themeColor": "#f6f4ee",
@@ -158,6 +159,7 @@
     ],
     "pages": {
       "home": {
+        "path": "",
         "meta": {
           "title": "Shreeji Xerox & Online Center | Print & Online Services in Rajkot",
           "description": "Shreeji Xerox & Online Center in Ramkrishna Nagar, Rajkot offers printing, photocopying, document finishing and online form assistance."
@@ -206,6 +208,7 @@
         }
       },
       "services": {
+        "path": "services.html",
         "meta": {
           "title": "All Services in Rajkot | Shreeji Xerox & Online Center",
           "description": "Browse Shreeji Xerox & Online Center services in Rajkot: photocopy, printouts, online form assistance, ID services, scanning, binding, lamination, photos and typing."
@@ -228,6 +231,7 @@
         "cta": { "eyebrow": "Need help choosing?", "title": "Ask us before you make the trip.", "button": "Call" }
       },
       "online": {
+        "path": "online-services.html",
         "meta": {
           "title": "Online Services & Form Assistance | Shreeji Rajkot",
           "description": "Get assistance with education, scholarship, exam and job forms, ID-related printouts, portal help, resumes and typing at Shreeji Xerox & Online Center, Rajkot."
@@ -269,6 +273,7 @@
         "cta": { "eyebrow": "Not sure what to bring?", "title": "Call before you visit.", "description": "We can check what information is relevant for the service you need." }
       },
       "print": {
+        "path": "print-services.html",
         "meta": {
           "title": "Printing, Xerox & Document Services in Rajkot | Shreeji",
           "description": "Explore photocopying, WhatsApp printouts, passport photos, scanning, binding and lamination at Shreeji Xerox & Online Center in Ramkrishna Nagar, Rajkot."
@@ -317,6 +322,7 @@
         }
       },
       "contact": {
+        "path": "contact.html",
         "meta": {
           "title": "Contact, Directions & Hours | Shreeji Xerox & Online Center",
           "description": "Find Shreeji Xerox & Online Center at Shop G-4, Spandan Complex, Ramkrishna Nagar Main Road, Rajkot. Open Monday to Saturday, 8 AM to 8 PM."
@@ -338,6 +344,7 @@
         }
       },
       "privacy": {
+        "path": "privacy.html",
         "meta": {
           "title": "Privacy | Shreeji Xerox & Online Center",
           "description": "Privacy information for the Shreeji Xerox & Online Center website, including external links, WhatsApp and map services."

@@ -333,16 +333,22 @@
     var description = document.querySelector('meta[name="description"]');
     var ogTitle = document.querySelector('meta[property="og:title"]');
     var ogDescription = document.querySelector('meta[property="og:description"]');
+    var ogUrl = document.querySelector('meta[property="og:url"]');
     var locale = document.querySelector('meta[property="og:locale"]');
+    var canonical = document.querySelector('link[rel="canonical"]');
+    var pageUrl = new URL(page.path, site.url).href;
     if (description) description.content = page.meta.description;
     if (ogTitle) ogTitle.content = page.meta.title;
     if (ogDescription) ogDescription.content = page.meta.description;
+    if (ogUrl) ogUrl.content = pageUrl;
     if (locale) locale.content = site.locale;
+    if (canonical) canonical.href = pageUrl;
     var address = site.contact.address;
     var schema = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       name: site.brand.name,
+      url: site.url,
       telephone: site.contact.phone,
       foundingDate: String(site.brand.established),
       address: {

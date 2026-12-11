@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://parthiv105.github.io/Shreeji-Online-Center.github.io/sitemap.xml
